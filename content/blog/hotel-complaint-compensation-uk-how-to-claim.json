@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/hotel-complaint-compensation-uk-how-to-claim",
+  "type": "post",
+  "title": "Hotel Complaint in the UK: How to Claim Compensation",
+  "description": "Hotel not as advertised? How to complain, what Citizens Advice says you can claim, and the difference between a package and an independent booking.",
+  "h1": "Hotel complaint in the UK: how to claim compensation",
+  "eyebrow": "Booking rights · Complaints",
+  "intro": "A deluxe room that turns out to be a standard one, or a hotel nowhere near the beach it promised, is frustrating. The good news is that Citizens Advice sets out a clear route for complaining and claiming. This guide summarises it, as of December 2026. It is general information, not legal advice.",
+  "keywords": [
+    "hotel complaint compensation uk",
+    "how to complain about a hotel",
+    "hotel not as advertised compensation",
+    "claim compensation hotel uk",
+    "citizens advice holiday accommodation complaint",
+    "hotel room not as booked",
+    "hotel complaint letter",
+    "complain about holiday accommodation",
+    "hotel refund uk"
+  ],
+  "cardText": "How to complain about a hotel and what Citizens Advice says you can claim.",
+  "sections": [
+    {
+      "h2": "When can you claim compensation?",
+      "html": "<p>Citizens Advice says a problem can justify compensation if you received something <strong>less valuable than you booked</strong>. Its examples: paying for a deluxe room and getting a standard one, or a hotel a bus ride from the beach when it was advertised as across the road.</p><p>You cannot claim if the problem was out of the holiday company’s control, such as bad weather, or if you have already been compensated, for example if the hotel made good while you were still staying there.</p>"
+    },
+    {
+      "h2": "Tell them straight away",
+      "html": "<p>If you are still at the hotel, Citizens Advice says to tell the company or travel agent about the problem <strong>as soon as possible</strong> so it can be fixed on the spot. It also says you should accept any reasonable alternatives you are offered. Take photos, keep receipts and note names and times.</p><p>Save the booking confirmation and what the listing promised. Our guides to <a href=\"/blog/hidden-hotel-fees-and-fake-discounts/\">hidden hotel fees</a> and <a href=\"/blog/free-cancellation-hotels-uk-booking-rights/\">free cancellation rights</a> help you check what you agreed to in the first place.</p>"
+    },
+    {
+      "h2": "What you can claim for",
+      "html": "<ul><li><strong>Loss of value:</strong> the difference between what you paid for and what you got.</li><li><strong>Out-of-pocket expenses:</strong> you will need receipts.</li><li><strong>Loss of enjoyment:</strong> Citizens Advice says there is no strict guidance on how much, and your claim must be reasonable.</li></ul>"
+    },
+    {
+      "h2": "Who do you complain to?",
+      "html": "<p>It depends how you booked. For a <strong>package holiday</strong>, write to the tour operator’s customer services department. For an <strong>independent booking or linked travel arrangement</strong>, write directly to the hotel or service provider. Where you booked separate hotel and flight arrangements, remember that different contracts apply to each.</p><p>If you booked through a comparison route, keep the booking reference from the site you finally paid. You can <a href=\"/compare/\">compare hotel prices</a> across several sites before you book, then keep a copy of the terms of the one you choose.</p>"
+    },
+    {
+      "h2": "How to write the complaint",
+      "html": "<p>Citizens Advice suggests including your booking reference, clear details of the problem, evidence such as photos and receipts, and the amount you want. Send it by registered post and keep a copy. If the offer is too low, you can ask for more.</p><p>If the company is an ABTA member you can register a complaint on the ABTA website. Small claims court is a last resort and can be expensive and slow. For help, Citizens Advice runs a consumer helpline on 0808 223 1133.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I claim if my hotel room is worse than I booked?",
+      "a": "Yes, Citizens Advice says you may claim if you received something less valuable than you paid for, such as a standard room instead of a deluxe one."
+    },
+    {
+      "q": "Should I complain at the hotel or afterwards?",
+      "a": "Both. Tell them as soon as possible so it can be fixed on the spot, then follow up in writing with evidence if it is not resolved."
+    },
+    {
+      "q": "Can I claim for bad weather?",
+      "a": "No. Citizens Advice says you cannot claim where the problem was out of the holiday company’s control, such as bad weather."
+    }
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "Citizens Advice: Complaining about your holiday accommodation",
+      "url": "https://www.citizensadvice.org.uk/consumer/travel-leisure-and-food/holidays/complaining-about-a-holiday-company/complaining-about-your-holiday-accommodation/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a",
+    "alt": "Bedside lamp beside a white hotel pillow",
+    "credit": "Rhema Kallianpur",
+    "creditUrl": "https://unsplash.com/@rhemakallianpur"
+  }
+}
