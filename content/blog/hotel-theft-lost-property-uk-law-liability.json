@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-07",
+  "updated": "2026-12-07",
+  "slug": "blog/hotel-theft-lost-property-uk-law-liability",
+  "type": "post",
+  "title": "Hotel Theft in the UK: Are Hotels Liable for Your Stuff?",
+  "description": "Hotel theft in the UK: what the Hotel Proprietors Act 1956 says about lost or stolen guest property, the £50 and £100 limits and when they don’t apply.",
+  "h1": "Hotel theft in the UK: are hotels liable for your belongings?",
+  "eyebrow": "Booking rights · Guest property",
+  "intro": "Something goes missing from your hotel room: a watch, a laptop, a bag left in the car park. Is the hotel responsible? In the UK, the Hotel Proprietors Act 1956 sets out when a hotel must pay and when its liability is capped. This guide explains the main rules in plain English, as of December 2026. It is general information, not legal advice; other consumer rights may also apply to your situation.",
+  "keywords": [
+    "hotel theft uk",
+    "hotel liable for stolen property",
+    "hotel proprietors act 1956",
+    "hotel lost property law uk",
+    "stolen from hotel room uk",
+    "hotel safe liability",
+    "hotel liability £50 £100",
+    "claim hotel stolen belongings",
+    "hotel car park theft liability"
+  ],
+  "cardText": "What the Hotel Proprietors Act 1956 says about stolen or lost guest property.",
+  "sections": [
+    {
+      "h2": "Who is covered by the Hotel Proprietors Act 1956?",
+      "html": "<p>Under section 2 of the Act, a hotel proprietor is not liable as an innkeeper for loss of or damage to a traveller’s property unless <strong>sleeping accommodation had been engaged for the traveller</strong> when the loss happened. Cover runs from midnight before to midnight after the stay in which you were a guest entitled to use that accommodation. In short, it protects people who have booked a room, not casual visitors to the bar or restaurant.</p>"
+    },
+    {
+      "h2": "The £50 and £100 limits",
+      "html": "<p>Where the hotel is liable as an innkeeper, the Act caps liability to any one guest at <strong>£50 for any one article and £100 in total</strong>. Those figures are in the legislation as enacted and are far lower than the value of most phones, laptops or jewellery. That is why what happens next matters so much.</p>"
+    },
+    {
+      "h2": "When the limits do not apply",
+      "html": "<p>The caps do not apply in three situations set out in the Act:</p><ul><li><strong>Negligence or wilful act:</strong> the property was stolen, lost or damaged through the default, neglect or wilful act of the proprietor or a member of staff.</li><li><strong>Deposited for safe custody:</strong> you expressly deposited the property with the proprietor or an authorised member of staff for safe keeping. If asked, you must have put it in a container fastened or sealed by you.</li><li><strong>Refused deposit:</strong> after arrival you offered the property for safe custody and it was refused, or you could not offer it because of the proprietor’s or staff’s default.</li></ul><p>If you carry valuables, ask reception to store them in the hotel safe and ask for a written receipt. A cheap in-room safe is useful too, but the Act’s protection is tied to what you deposit with the hotel.</p>"
+    },
+    {
+      "h2": "The hotel must display the notice",
+      "html": "<p>A hotel can only rely on the £50 and £100 caps if, when you brought your property in, it had <strong>displayed a copy of the notice set out in the Act’s Schedule</strong>, in plain type, somewhere guests can conveniently read it, at or near reception or, if there is no reception, near the main entrance. The notice explains that the hotel may sometimes have to pay for lost or damaged guest property even when nobody was at fault, subject to the limits. If you never saw one, take a photo of reception and mention it when you complain.</p>"
+    },
+    {
+      "h2": "Cars, car parks and animals",
+      "html": "<p>The Act says a proprietor is not liable as an innkeeper for loss of or damage to <strong>vehicles, property left in them, or horses and other live animals</strong> and their equipment. So a break-in to your car in the hotel car park is not covered by these rules, although other legal routes may exist depending on the facts. Never leave valuables visible in a car.</p>"
+    },
+    {
+      "h2": "What to do if something goes missing",
+      "html": "<ol><li>Tell the hotel manager straight away and ask for an incident report.</li><li>Report theft to the police and get a crime reference number; your insurer will need it.</li><li>Photograph where the item was, take note of names and times, and keep your booking confirmation.</li><li>Check your travel or contents insurance, which often pays more than the Act’s limits.</li><li>Put your complaint in writing; our guide to a <a href=\"/blog/hotel-complaint-compensation-uk-how-to-claim/\">hotel complaint and compensation</a> shows how.</li></ol><p>Booking safely helps too: see our tips on <a href=\"/blog/hotel-booking-scams-fake-messages-how-to-stay-safe/\">hotel booking scams</a>, and <a href=\"/compare/\">compare hotel prices</a> and cancellation terms before you commit.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much can I claim if a hotel loses my property?",
+      "a": "If the hotel is liable as an innkeeper, the Hotel Proprietors Act 1956 caps liability at £50 per article and £100 in total, unless an exception such as negligence by staff or a deposit for safe custody applies."
+    },
+    {
+      "q": "Is a hotel responsible for items stolen from my car?",
+      "a": "The Act says a proprietor is not liable as an innkeeper for vehicles or property left in them. Report the theft to the police and check your motor insurance."
+    },
+    {
+      "q": "Does the hotel have to display a notice?",
+      "a": "To rely on the £50 and £100 caps, the hotel must have displayed the notice from the Act’s Schedule, in plain type, near reception or the main entrance, when you brought your property in."
+    },
+    {
+      "q": "Does my travel insurance cover hotel theft?",
+      "a": "Many policies cover stolen belongings up to set limits, often with conditions such as reporting to the police. Check your policy wording."
+    }
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "legislation.gov.uk: Hotel Proprietors Act 1956, section 2",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/4-5/62/section/2"
+    },
+    {
+      "title": "legislation.gov.uk: Hotel Proprietors Act 1956, Schedule (notice)",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/4-5/62/schedule"
+    }
+  ],
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Challenger_Hotel_Safe.jpg/1920px-Challenger_Hotel_Safe.jpg",
+    "alt": "Electronic safe inside a hotel room wardrobe",
+    "credit": "TaurusEmerald / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Challenger_Hotel_Safe.jpg"
+  }
+}
