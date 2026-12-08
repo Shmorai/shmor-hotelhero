@@ -148,5 +148,10 @@
     "hotels/london",
     "blog/uk-hotel-star-ratings-explained",
     "blog/accessible-hotel-rooms-uk-your-rights-how-to-book"
-  ]
+  ],
+  "partners": [
+    "cj5275597-rentals",
+    "cj5275597-deals"
+  ],
+  "partnersTitle": "Family stays from our partners"
 }

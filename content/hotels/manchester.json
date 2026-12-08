@@ -96,5 +96,10 @@
       "q": "How do I compare Manchester hotel prices?",
       "a": "Enter your dates on our compare page to open the same stay on several booking sites, then compare the total price, cancellation terms and any extra charges, not just the headline rate."
     }
-  ]
+  ],
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Book with our hotel partners"
 }

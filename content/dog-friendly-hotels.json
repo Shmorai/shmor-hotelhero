@@ -138,7 +138,7 @@
   "sections": [
     {
       "h2": "Before you book with your dog",
-      "html": "<ul><li><strong>Check the pet fee.</strong> Many hotels charge a per-night or per-stay fee for dogs.</li>\n<li><strong>Check the rules.</strong> Hotels may limit the number or size of dogs, or which rooms and areas they’re allowed in.</li>\n<li><strong>Tell the hotel.</strong> Add your dog to the booking or message the hotel so a suitable room is ready.</li>\n<li><strong>Beach rules.</strong> Some beaches restrict dogs in summer, so check local signs.</li></ul>"
+      "html": "<ul><li><strong>Check the pet fee.</strong> Many hotels charge a per-night or per-stay fee for dogs.</li>\n<li><strong>Check the rules.</strong> Hotels may limit the number or size of dogs, or which rooms and areas they’re allowed in.</li>\n<li><strong>Tell the hotel.</strong> Add your dog to the booking or message the hotel so a suitable room is ready.</li>\n<li><strong>Beach rules.</strong> Some beaches restrict dogs in summer, so check local signs.</li></ul>\n<p>[[link:cj5275597-pets|Hotels.com’s pet-friendly hotels]] list lets you filter for stays that accept dogs; always confirm the fee and room rules with the hotel.</p>"
     }
   ],
   "faqs": [
@@ -152,5 +152,9 @@
     "weekend-breaks",
     "family-hotels",
     "blog/assistance-dogs-uk-hotels-your-rights"
-  ]
+  ],
+  "partners": [
+    "cj5275597-pets"
+  ],
+  "partnersTitle": "Pet-friendly stays from our partners"
 }

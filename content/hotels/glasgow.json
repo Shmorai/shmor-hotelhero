@@ -88,5 +88,10 @@
       "q": "How do I compare Glasgow hotel prices?",
       "a": "Use the compare form to open the same dates on several booking sites, then check the total price including any fees and the cancellation terms before you choose."
     }
-  ]
+  ],
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Book with our hotel partners"
 }

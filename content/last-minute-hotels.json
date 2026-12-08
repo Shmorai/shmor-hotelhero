@@ -173,7 +173,7 @@
   "sections": [
     {
       "h2": "Tips for booking a hotel at the last minute",
-      "html": "<ul><li><strong>Compare quickly, but compare.</strong> Last-minute prices can vary a lot between sites.</li>\n<li><strong>Check check-in times.</strong> If you’re arriving late, make sure the hotel has a 24-hour reception or a late check-in option.</li>\n<li><strong>Use the apps’ maps.</strong> Most booking sites let you search around your current location.</li>\n<li><strong>Read the cancellation terms.</strong> Same-day bookings are often non-refundable.</li></ul>"
+      "html": "<ul><li><strong>Compare quickly, but compare.</strong> Last-minute prices can vary a lot between sites.</li>\n<li><strong>Check check-in times.</strong> If you’re arriving late, make sure the hotel has a 24-hour reception or a late check-in option.</li>\n<li><strong>Use the apps’ maps.</strong> Most booking sites let you search around your current location.</li>\n<li><strong>Read the cancellation terms.</strong> Same-day bookings are often non-refundable.</li></ul>\n[[button:cj5288967-lastminute|See last-minute deals at Expedia]]"
     }
   ],
   "faqs": [
@@ -188,5 +188,10 @@
     "hotels",
     "blog/hidden-hotel-fees-and-fake-discounts",
     "blog/hotel-complaint-compensation-uk-how-to-claim"
-  ]
+  ],
+  "partners": [
+    "cj5288967-lastminute",
+    "cj5275597-deals"
+  ],
+  "partnersTitle": "Last-minute deals from our partners"
 }

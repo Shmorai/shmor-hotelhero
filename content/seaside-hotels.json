@@ -148,5 +148,10 @@
     "hotels/brighton",
     "dog-friendly-hotels",
     "family-hotels"
-  ]
+  ],
+  "partners": [
+    "cj5275597-rentals",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Coastal stays from our partners"
 }

@@ -42,7 +42,7 @@
     },
     {
       "h2": "A quick checklist before you book",
-      "html": "<ul><li>Does the rate say <em>free cancellation</em> or <em>non-refundable</em>, and until when?</li><li>Is anything charged now, such as a deposit?</li><li>Is there a separate fee or local tax payable at the hotel? See our guide to the <a href=\"/blog/uk-visitor-levy-edinburgh-wales-hotel-bookings/\">UK visitor levy</a>.</li><li>Save a screenshot or email of the cancellation terms at the time of booking.</li><li>Put the cancellation deadline in your calendar.</li></ul><p>For flexible trips, our <a href=\"/last-minute-hotels/\">last-minute hotels</a> and <a href=\"/weekend-breaks/\">weekend breaks</a> pages are a good place to start comparing.</p>"
+      "html": "<ul><li>Does the rate say <em>free cancellation</em> or <em>non-refundable</em>, and until when?</li><li>Is anything charged now, such as a deposit?</li><li>Is there a separate fee or local tax payable at the hotel? See our guide to the <a href=\"/blog/uk-visitor-levy-edinburgh-wales-hotel-bookings/\">UK visitor levy</a>.</li><li>Save a screenshot or email of the cancellation terms at the time of booking.</li><li>Put the cancellation deadline in your calendar.</li></ul><p>For flexible trips, our <a href=\"/last-minute-hotels/\">last-minute hotels</a> and <a href=\"/weekend-breaks/\">weekend breaks</a> pages are a good place to start comparing.</p>\n<p>Booking sites usually label free-cancellation rates clearly: see [[link:cj5275597-deals|Hotels.com’s free-cancellation deals]] or [[link:cj5288967-cancellation|Expedia’s free-cancellation hotels]], and read the deadline on each rate before you pay.</p>"
     }
   ],
   "faqs": [
@@ -68,5 +68,10 @@
   "updated": "2026-11-20",
   "date": "2026-11-20",
   "slug": "blog/free-cancellation-hotels-uk-booking-rights",
-  "type": "post"
+  "type": "post",
+  "partners": [
+    "cj5275597-deals",
+    "cj5288967-cancellation"
+  ],
+  "partnersTitle": "Free-cancellation rates from our partners"
 }

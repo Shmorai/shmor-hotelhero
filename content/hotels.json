@@ -464,5 +464,10 @@
     "blog/uk-hotel-star-ratings-explained",
     "blog/hotel-theft-lost-property-uk-law-liability"
   ],
-  "ctaSearch": false
+  "ctaSearch": false,
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Book with our hotel partners"
 }

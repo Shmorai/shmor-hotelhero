@@ -6,7 +6,8 @@
    once it exists, that provider's buttons go through shmor.ai/go/ instead (tracked). */
 const fill = (t, v) => t.replace(/{(q|qp|in|out|adults|rooms)}/g, (m, k) =>
   k === 'q' ? encodeURIComponent(v.q || '') : k === 'qp' ? encodeURIComponent(String(v.q || '').trim().replace(/\s+/g, '-')) : (v[k] ?? ''));
-const provHref = (p, q, kit, src) => p.link && kit.LINKS[p.link] ? kit.goHref(p.link, src)
+// Tracked providers keep the prefilled search: /go/ passes "dest" on as a deep link when the link lists that host in "deep"
+const provHref = (p, q, kit, src) => p.link && kit.LINKS[p.link] ? kit.goHref(p.link, src) + (q && kit.LINKS[p.link].deep ? '&dest=' + encodeURIComponent(fill(p.urlNoDates || p.url, { q })) : '')
   : q ? fill(p.urlNoDates || p.url, { q }) : p.home;
 const provRel = (p, kit) => p.link && kit.LINKS[p.link] ? kit.AFF : 'rel="nofollow noopener" target="_blank"';
 const compareHref = q => `/compare/?q=${encodeURIComponent(q)}`;
@@ -51,8 +52,8 @@ function compare(b, page, kit) {
   const { esc } = kit;
   const list = kit.site.providers || [];
   const data = list.map(p => ({ id: p.id, name: p.name, color: p.color, note: p.note || '',
-    url: p.link && kit.LINKS[p.link] ? '' : p.url, urlNoDates: p.link && kit.LINKS[p.link] ? '' : (p.urlNoDates || p.url),
-    go: p.link && kit.LINKS[p.link] ? kit.goHref(p.link, 'compare') : '', home: p.home }));
+    url: p.link && kit.LINKS[p.link] && !kit.LINKS[p.link].deep ? '' : p.url, urlNoDates: p.link && kit.LINKS[p.link] && !kit.LINKS[p.link].deep ? '' : (p.urlNoDates || p.url),
+    go: p.link && kit.LINKS[p.link] ? kit.goHref(p.link, 'compare') : '', deep: !!(p.link && kit.LINKS[p.link] && kit.LINKS[p.link].deep), home: p.home }));
   return `<section class="blocks blocks-compare"><div class="wrap">
   <div class="hh-res-head"><h2 id="hh-res-title">${esc(b.title || 'Compare hotel prices on every site')}</h2><p id="hh-res-sub">${b.intro || 'Enter a destination and dates above, then open each site to see its live prices for the same stay.'}</p></div>
   <ol class="hh-results" id="hh-results"${kit.site.priceApi ? ` data-price-api="${esc(kit.site.priceApi)}"` : ''}>${list.map((p, n) => `<li class="hh-row" style="--pc:${esc(p.color)}"><span class="hh-rank">${n + 1}</span><span class="hh-mark">${esc(p.name)}</span><span class="hh-note">${esc(p.note || '')}</span><a class="hh-open" href="${esc(provHref(p, '', kit, 'compare'))}" ${provRel(p, kit)}>Visit ${esc(p.name)} ↗</a></li>`).join('')}</ol>

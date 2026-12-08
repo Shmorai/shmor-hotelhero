@@ -171,7 +171,7 @@
   "sections": [
     {
       "h2": "Making the most of a weekend break",
-      "html": "<ul><li><strong>City hotels can be cheaper at weekends</strong>, when business travellers go home.</li>\n<li><strong>Countryside and seaside hotels often cost more at weekends</strong>, so try Sunday–Tuesday for a bargain.</li>\n<li><strong>Ask about late checkout.</strong> It makes a Sunday far more relaxed, and some sites include it on member rates.</li></ul>"
+      "html": "<ul><li><strong>City hotels can be cheaper at weekends</strong>, when business travellers go home.</li>\n<li><strong>Countryside and seaside hotels often cost more at weekends</strong>, so try Sunday–Tuesday for a bargain.</li>\n<li><strong>Ask about late checkout.</strong> It makes a Sunday far more relaxed, and some sites include it on member rates.</li></ul>\n<p>Travelling by air? A [[link:cj5288967-packages|flight + hotel package at Expedia]] can cost less than booking the two separately, so price both ways.</p>"
     }
   ],
   "faqs": [
@@ -186,5 +186,10 @@
     "last-minute-hotels",
     "blog/hidden-hotel-fees-and-fake-discounts",
     "blog/hotel-theft-lost-property-uk-law-liability"
-  ]
+  ],
+  "partners": [
+    "cj5288967-packages",
+    "cj5275597-deals"
+  ],
+  "partnersTitle": "Weekend break deals from our partners"
 }

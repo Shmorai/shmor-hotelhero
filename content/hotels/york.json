@@ -72,5 +72,10 @@
       "q": "Is it worth staying inside York’s city walls?",
       "a": "If you want to walk everywhere, yes. Hotels just outside the walls, or near the station, can be better value and are still only a short walk from the centre."
     }
-  ]
+  ],
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Book with our hotel partners"
 }

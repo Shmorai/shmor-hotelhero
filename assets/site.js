@@ -114,7 +114,8 @@
     document.getElementById('hh-res-sub').textContent = (v['in'] ? fmt(v['in']) + ' – ' + fmt(v.out) + ' · ' + nights + ' night' + (nights > 1 ? 's' : '') + ' · ' : '') +
       v.adults + ' guest' + (v.adults > 1 ? 's' : '') + ', ' + v.rooms + ' room' + (v.rooms > 1 ? 's' : '') + '. Each button opens that site’s live prices for the same stay in a new tab.';
     out.innerHTML = provs.map(function (p, n) {
-      var href = p.go || fill(v['in'] && p.url ? p.url : p.urlNoDates || p.home);
+      var target = fill(v['in'] && p.url ? p.url : p.urlNoDates || p.home);
+      var href = p.go ? p.go + (p.deep ? '&dest=' + encodeURIComponent(target) : '') : target;
       var rel = p.go ? 'sponsored nofollow noopener' : 'nofollow noopener';
       return '<li class="hh-row" style="--pc:' + esc(p.color) + '"><span class="hh-rank">' + (n + 1) + '</span><span class="hh-mark">' + esc(p.name) + '</span><span class="hh-note">' + esc(p.note) +
         '</span><a class="hh-open" href="' + esc(href) + '" rel="' + rel + '" target="_blank" data-open>See live prices ↗</a></li>';
@@ -186,9 +187,10 @@
       var card = function (h, n) {
         var vq = { q: h.name + ', ' + place.q };
         var link = function (p) {
-          if (p.go) return p.go;
+          if (p.go && !p.deep) return p.go;
           var t = v['in'] && p.url ? p.url : p.urlNoDates || p.url;
-          return t.replace(/{(q|qp|in|out|adults|rooms)}/g, function (m, x) { return x === 'q' ? encodeURIComponent(vq.q) : x === 'qp' ? encodeURIComponent(vq.q.replace(/\s+/g, '-')) : encodeURIComponent(v[x] || ''); });
+          t = t.replace(/{(q|qp|in|out|adults|rooms)}/g, function (m, x) { return x === 'q' ? encodeURIComponent(vq.q) : x === 'qp' ? encodeURIComponent(vq.q.replace(/\s+/g, '-')) : encodeURIComponent(v[x] || ''); });
+          return p.go ? p.go + '&dest=' + encodeURIComponent(t) : t;
         };
         var offers = {}, best = null;
         (h.offers || []).forEach(function (o) { if (o.price > 0 && o.url) { offers[o.site] = o; if (!best || o.price < best.price) best = o; } });

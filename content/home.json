@@ -671,7 +671,7 @@
   "sections": [
     {
       "h2": "How to get the cheapest price for a UK hotel",
-      "html": "<ul><li><strong>Compare the same stay everywhere.</strong> Same hotel, same dates, same room type and same board (room only or with breakfast).</li>\n<li><strong>Look at the total, not the headline.</strong> Some sites show prices before taxes or fees, and city taxes or parking can add to the bill.</li>\n<li><strong>Check the hotel’s own website too.</strong> Hotels sometimes offer direct-booking perks such as free breakfast or flexible cancellation.</li>\n<li><strong>Be flexible with dates.</strong> City hotels are often cheaper at weekends, while countryside and seaside hotels often cost less midweek.</li>\n<li><strong>Weigh up refundable rates.</strong> A non-refundable rate is usually cheaper, but a free-cancellation rate lets you rebook if prices drop.</li>\n<li><strong>Sign in for member prices.</strong> Several booking sites show lower prices to members who are logged in. Membership is usually free.</li></ul>"
+      "html": "<ul><li><strong>Compare the same stay everywhere.</strong> Same hotel, same dates, same room type and same board (room only or with breakfast).</li>\n<li><strong>Look at the total, not the headline.</strong> Some sites show prices before taxes or fees, and city taxes or parking can add to the bill.</li>\n<li><strong>Check the hotel’s own website too.</strong> Hotels sometimes offer direct-booking perks such as free breakfast or flexible cancellation.</li>\n<li><strong>Be flexible with dates.</strong> City hotels are often cheaper at weekends, while countryside and seaside hotels often cost less midweek.</li>\n<li><strong>Weigh up refundable rates.</strong> A non-refundable rate is usually cheaper, but a free-cancellation rate lets you rebook if prices drop.</li>\n<li><strong>Sign in for member prices.</strong> Several booking sites show lower prices to members who are logged in. Membership is usually free.</li></ul>\n<p>Booking sites such as [[link:cj5275597-deals|Hotels.com]] and [[link:cj5288967-home|Expedia]] often show different prices and cancellation terms for the same room, so compare both before you pay.</p>"
     },
     {
       "h2": "Hotel deals across England, Scotland, Wales and Northern Ireland",
@@ -708,5 +708,10 @@
   ],
   "relatedTitle": "Plan your stay",
   "ctaSearch": false,
-  "latestPosts": 3
+  "latestPosts": 3,
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Book with our hotel partners"
 }

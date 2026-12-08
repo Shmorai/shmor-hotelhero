@@ -79,5 +79,10 @@
     "blog/hidden-hotel-fees-and-fake-discounts",
     "blog/hotel-complaint-compensation-uk-how-to-claim"
   ],
-  "ctaSearch": false
+  "ctaSearch": false,
+  "partners": [
+    "cj5275597-home",
+    "cj5288967-home"
+  ],
+  "partnersTitle": "Our hotel booking partners"
 }
