@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "slug": "blog/booking-hotel-through-comparison-site-who-to-contact",
+  "type": "post",
+  "title": "Hotel Comparison Sites: What Happens After You Click",
+  "description": "Booking a hotel through a comparison site: how it works, why the booking is with the provider, who to contact if things go wrong and what to check first.",
+  "h1": "Booking a hotel through a comparison site: what happens after you click",
+  "eyebrow": "Booking rights · How comparison works",
+  "intro": "A hotel comparison search shows where a room is offered, but the booking itself is usually made with whichever site you click through to. That matters when you need to change a booking or complain. This guide explains the practical difference and what Citizens Advice says about complaints, as of December 2026. It is general information, not legal advice.",
+  "keywords": [
+    "hotel comparison site",
+    "compare hotel prices uk",
+    "booking hotel through comparison site",
+    "who to contact hotel booking problem",
+    "booking.com vs hotels.com vs expedia",
+    "hotel metasearch",
+    "cheapest way to book a hotel uk",
+    "compare hotel booking sites",
+    "hotel booking comparison uk",
+    "book direct or comparison site hotel"
+  ],
+  "cardText": "How booking through a comparison site works, and who to contact when something goes wrong.",
+  "sections": [
+    {
+      "h2": "Comparison site vs booking site: what's the difference?",
+      "html": "<p>A comparison (or metasearch) site lists where a hotel is available. When you pick an offer you are normally sent to another company, such as Booking.com, Hotels.com or Expedia, or to the hotel itself, to complete the booking. That company then holds your reservation, takes your payment and sets the cancellation terms.</p><p>On HotelHero, our <a href=\"/compare/\">compare page</a> works this way: it opens each booking site for your destination and dates, so you can check the price yourself. We do not show live prices of our own, and a price you see on one site can differ from another, so always check the final total on the page where you pay.</p>"
+    },
+    {
+      "h2": "Check the terms on the page where you book",
+      "html": "<p>Because the contract is with the provider, read its page, not just the comparison result. Look at the <strong>total price</strong> including taxes and fees, whether the rate is <strong>free cancellation</strong> or non-refundable, the payment date, and the hotel's check-in rules. Our guides to <a href=\"/blog/free-cancellation-hotels-uk-booking-rights/\">free cancellation rights</a> and <a href=\"/blog/hidden-hotel-fees-and-fake-discounts/\">hidden fees and fake discounts</a> go into detail.</p>"
+    },
+    {
+      "h2": "Is a hotel booking protected like a package holiday?",
+      "html": "<p>Usually a hotel-only booking is not a package. Citizens Advice explains that if you book a link from a company you'd already booked with, within 24 hours, without re-entering your details, it may count as a package holiday. If you had to re-enter your details, it may be a linked travel arrangement. Your rights differ in each case, so check which applies. A plain hotel booking made on one site generally has neither, which is why keeping your paperwork matters.</p><p>Planning a trip with flights too? See our <a href=\"/hotels/\">hotel city guides</a> and read the booking terms for each part of the trip.</p>"
+    },
+    {
+      "h2": "If something goes wrong: who to contact",
+      "html": "<p>Citizens Advice says to report a problem <strong>as soon as you can</strong>: if you say nothing until you get home, you may get less compensation or none. Tell the hotel straight away if you are still there, and keep receipts, photos and copies of everything you send and receive, with your booking reference. Citizens Advice suggests writing to the hotel or provider with the problem, your evidence and the outcome you want, and you can ask for more if the offer is too low. For help, the Citizens Advice consumer helpline is 0808 223 1133. Our <a href=\"/blog/hotel-complaint-compensation-uk-how-to-claim/\">hotel complaints guide</a> covers the steps in more detail.</p>"
+    },
+    {
+      "h2": "A simple routine before you book",
+      "html": "<ol><li>Compare the same room, dates and board type on each site.</li><li>Open the final payment page and note the total and cancellation date.</li><li>Take a screenshot of the terms and save the confirmation email.</li><li>Check <a href=\"/last-minute-hotels/\">last-minute hotels</a> or your city page for other options before you commit.</li></ol>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who do I contact if I booked through a comparison site?",
+      "a": "Usually the company you completed the booking with, as it holds your reservation and payment. Your confirmation email will name it. If you are at the hotel, tell staff straight away."
+    },
+    {
+      "q": "Is a hotel-only booking a package holiday?",
+      "a": "Not usually. Citizens Advice says a link from a company you'd already booked with, within 24 hours and without re-entering details, may count as a package; re-entering details may make it a linked travel arrangement."
+    },
+    {
+      "q": "Should I report a hotel problem immediately?",
+      "a": "Yes. Citizens Advice says that if you don't say anything until you get home, you might get less compensation or none at all."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Citizens Advice: Complaining about your holiday accommodation",
+      "url": "https://www.citizensadvice.org.uk/consumer/travel-leisure-and-food/holidays/complaining-about-a-holiday-company/complaining-about-your-holiday-accommodation/"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ahwahnee_Hotel_lobby.JPG/1920px-Ahwahnee_Hotel_lobby.JPG",
+    "alt": "Large hotel lobby with seating and a stone fireplace",
+    "credit": "Amadscientist / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ahwahnee_Hotel_lobby.JPG"
+  },
+  "related": []
+}
