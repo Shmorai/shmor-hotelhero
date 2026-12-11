@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "slug": "blog/pay-for-hotel-by-credit-card-section-75-chargeback",
+  "type": "post",
+  "title": "Paying for a Hotel by Card: Section 75 and Chargeback",
+  "description": "Paying for a UK hotel by credit or debit card: how Section 75 and chargeback work, the £100 to £30,000 limit and why booking sites can matter.",
+  "h1": "Paying for a hotel by card: Section 75 and chargeback explained",
+  "eyebrow": "Know your rights · Payments",
+  "intro": "If a hotel booking goes wrong, how you paid can decide whether you get your money back. UK credit card and debit card protections work differently, and they have limits that surprise people. This guide summarises Citizens Advice's explanation, as of December 2026. It is general information, not legal advice.",
+  "keywords": [
+    "section 75 hotel booking",
+    "chargeback hotel booking",
+    "pay hotel by credit card protection",
+    "hotel refund credit card uk",
+    "debit card chargeback hotel",
+    "hotel booking refund card",
+    "section 75 booking.com",
+    "hotel not as described refund",
+    "paying for hotel deposit credit card"
+  ],
+  "cardText": "Credit card or debit card? How Section 75 and chargeback can help if a hotel stay goes wrong.",
+  "sections": [
+    {
+      "h2": "Section 75 or chargeback: which applies?",
+      "html": "<p>Citizens Advice sets out which route to use depending on how you paid:</p><ul><li><strong>Debit card:</strong> chargeback.</li><li><strong>Credit card, under £100:</strong> chargeback.</li><li><strong>Credit card, £100 to £30,000:</strong> Section 75 of the Consumer Credit Act.</li><li><strong>PayPal:</strong> open a dispute on the PayPal website.</li></ul><p>You can ask for a refund if you did not get what you paid for or it was significantly not as described. Contact the hotel or booking company first, in writing, and keep copies.</p>"
+    },
+    {
+      "h2": "How Section 75 works",
+      "html": "<p>Under Section 75, your credit card provider is legally responsible if something goes wrong, so they can refund you. The item must cost more than £100 and no more than £30,000, and the limit applies to a single item, not the whole order. For a hotel stay, the room booking is likely to be that single item, but check the figures against your own booking.</p><p>If you paid part by credit card, such as a deposit, Citizens Advice says you can claim the full item cost even if the rest was paid another way. You can only claim from one credit card provider. Make the claim in writing; for a joint card, the main cardholder should contact the provider.</p>"
+    },
+    {
+      "h2": "How chargeback works",
+      "html": "<p>Chargeback is a card scheme process, not a legal right. Your provider asks the hotel's bank to return the money. Citizens Advice says you can ask for the amount you paid on that card, or a smaller sum reflecting the problem, and you cannot claim money paid another way. The hotel can challenge a refund even after you receive it, so keep the money for a few weeks if you can. Citizens Advice's page does not state time limits for chargeback, so ask your provider how long you have and act quickly.</p>"
+    },
+    {
+      "h2": "Booking through a site: does it matter?",
+      "html": "<p>It can. Citizens Advice says Section 75 usually does not apply if you bought through a third party, such as a marketplace, voucher site, wallet or travel agent, and notes this includes some travel agents. If you booked through an online travel site or paid a site rather than the hotel, ask your card provider early which route applies, and say who you paid. Our guide to <a href=\"/blog/booking-hotel-through-comparison-site-who-to-contact/\">who to contact when you book via a comparison site</a> explains who is who.</p><p>It is also worth knowing your rights before you pay: see <a href=\"/blog/free-cancellation-hotels-uk-booking-rights/\">free cancellation hotels and UK booking rights</a> and <a href=\"/blog/hidden-hotel-fees-and-fake-discounts/\">how to spot hidden fees</a>.</p>"
+    },
+    {
+      "h2": "If your claim is rejected",
+      "html": "<p>Citizens Advice says that with Section 75 you can ask the Financial Ombudsman Service to review your case. With chargeback, ask your provider why it failed; if they refused to try, you can complain to the Ombudsman. It is independent and considers both sides, so the outcome may not go your way. Start by trying to resolve the problem with the hotel, then use the <a href=\"/blog/hotel-complaint-compensation-uk-how-to-claim/\">hotel complaints guide</a>. When you are ready to book, <a href=\"/compare/\">compare hotel prices across booking sites</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Section 75 cover hotel bookings?",
+      "a": "It can, if you paid by credit card and the item costs more than £100 and up to £30,000. Citizens Advice notes it usually does not apply if you bought through a third party such as a travel agent, so check with your card provider."
+    },
+    {
+      "q": "Can I use chargeback if I paid by debit card?",
+      "a": "Citizens Advice says chargeback is the route for debit cards, and for credit card payments under £100. It is a card scheme process rather than a legal right, so the provider may refuse."
+    },
+    {
+      "q": "What if I only paid a deposit on my credit card?",
+      "a": "Citizens Advice says that if you paid part of the cost by credit card you can claim the full item cost, even if you paid the rest another way."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Citizens Advice: Getting your money back if you paid by card or PayPal",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+    "alt": "Neatly made hotel bed with white linen and throw pillows",
+    "credit": "Vojtech Bruzek",
+    "creditUrl": "https://unsplash.com/@vojtechbruzek"
+  },
+  "related": []
+}
